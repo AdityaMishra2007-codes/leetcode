@@ -166,4 +166,20 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Tree
+|  |
+| ------- |
+| [1302-deepest-leaves-sum](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1302-deepest-leaves-sum) |
+## Depth-First Search
+|  |
+| ------- |
+| [1302-deepest-leaves-sum](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1302-deepest-leaves-sum) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1302-deepest-leaves-sum](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1302-deepest-leaves-sum) |
+## Binary Tree
+|  |
+| ------- |
+| [1302-deepest-leaves-sum](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1302-deepest-leaves-sum) |
 <!---LeetCode Topics End-->
