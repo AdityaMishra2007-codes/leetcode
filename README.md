@@ -22,6 +22,7 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 | [0136-single-number](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0137-single-number-ii) |
 | [0217-contains-duplicate](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0238-product-of-array-except-self) |
 | [1331-rank-transform-of-an-array](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -182,4 +183,8 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 |  |
 | ------- |
 | [1302-deepest-leaves-sum](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1302-deepest-leaves-sum) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
