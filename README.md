@@ -23,6 +23,7 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 | [0137-single-number-ii](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0137-single-number-ii) |
 | [0217-contains-duplicate](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0238-product-of-array-except-self) |
+| [0274-h-index](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0274-h-index) |
 | [1331-rank-transform-of-an-array](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -124,6 +125,7 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 | [0075-sort-colors](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0075-sort-colors) |
 | [0147-insertion-sort-list](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0147-insertion-sort-list) |
 | [0217-contains-duplicate](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0217-contains-duplicate) |
+| [0274-h-index](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0274-h-index) |
 | [1331-rank-transform-of-an-array](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## String Matching
@@ -187,4 +189,8 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0238-product-of-array-except-self) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
