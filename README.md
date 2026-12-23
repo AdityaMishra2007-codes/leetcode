@@ -26,6 +26,7 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 | [0238-product-of-array-except-self](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0274-h-index) |
 | [1331-rank-transform-of-an-array](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [1470-shuffle-the-array](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1929-concatenation-of-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/3727-maximum-alternating-sum-of-squares) |
