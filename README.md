@@ -26,6 +26,7 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 | [0238-product-of-array-except-self](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0274-h-index) |
 | [0485-max-consecutive-ones](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0735-asteroid-collision](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0735-asteroid-collision) |
 | [1331-rank-transform-of-an-array](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1470-shuffle-the-array](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1929-concatenation-of-array) |
@@ -88,6 +89,7 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 ## Stack
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0735-asteroid-collision) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 ## Bracket Sequences
 |  |
@@ -201,5 +203,6 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0735-asteroid-collision) |
 | [1929-concatenation-of-array](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
