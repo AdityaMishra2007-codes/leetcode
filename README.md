@@ -22,6 +22,7 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 | [0128-longest-consecutive-sequence](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0137-single-number-ii) |
+| [0209-minimum-size-subarray-sum](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0274-h-index) |
@@ -100,6 +101,7 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -117,6 +119,7 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0209-minimum-size-subarray-sum](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 ## Divide and Conquer
 |  |
@@ -197,6 +200,7 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0238-product-of-array-except-self) |
 ## Counting Sort
 |  |
