@@ -211,4 +211,8 @@ this is the repo where i will store all my solved leetcode problems.this is my 2
 | ------- |
 | [0735-asteroid-collision](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/0735-asteroid-collision) |
 | [1929-concatenation-of-array](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1929-concatenation-of-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/AdityaMishra2007-codes/leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
